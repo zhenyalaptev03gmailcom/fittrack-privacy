@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Удаление аккаунта — FitTrack</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #1A1A2E; color: #E0E0E0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; }
+        .container { max-width: 700px; margin: 0 auto; padding: 40px 20px; }
+        .logo { display: inline-block; background: linear-gradient(135deg, #FF6B35, #FF8C55); color: white; font-weight: bold; font-size: 18px; padding: 8px 16px; border-radius: 12px; margin-bottom: 20px; }
+        h1 { color: #FF6B35; font-size: 28px; margin-bottom: 10px; }
+        .subtitle { color: #888; margin-bottom: 30px; }
+        h2 { color: #FF8C55; font-size: 20px; margin: 30px 0 15px; }
+        .step { background: #252540; border-radius: 12px; padding: 20px; margin-bottom: 15px; border-left: 4px solid #FF6B35; }
+        .step-num { background: #FF6B35; color: white; display: inline-block; width: 30px; height: 30px; border-radius: 50%; text-align: center; line-height: 30px; font-weight: bold; margin-right: 10px; }
+        .step-title { font-weight: bold; color: white; font-size: 16px; }
+        .step p { margin-top: 8px; color: #BBB; }
+        .warning { background: #3A2020; border: 1px solid #FF6B35; border-radius: 12px; padding: 20px; margin: 25px 0; }
+        .warning-title { color: #FF6B35; font-weight: bold; margin-bottom: 8px; }
+        ul { padding-left: 20px; margin: 10px 0; }
+        li { margin-bottom: 8px; color: #CCC; }
+        li::marker { color: #FF6B35; }
+        .contact { background: #252540; border-radius: 12px; padding: 20px; margin-top: 30px; text-align: center; }
+        .contact a { color: #FF6B35; text-decoration: none; font-weight: bold; font-size: 18px; }
+        .contact a:hover { text-decoration: underline; }
+        .nav-link { color: #FF6B35; text-decoration: none; display: inline-block; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">FT</div>
+        <h1>Удаление аккаунта</h1>
+        <p class="subtitle">Инструкция по удалению аккаунта и данных в приложении FitTrack</p>
+
+        <a href="index.html" class="nav-link">&larr; Политика конфиденциальности</a>
+
+        <h2>Как удалить аккаунт</h2>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            <span class="step-title">Откройте приложение FitTrack</span>
+            <p>Запустите приложение и войдите в свой аккаунт.</p>
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            <span class="step-title">Перейдите в Профиль</span>
+            <p>На главном экране нажмите на аватар в левом верхнем углу или перейдите в раздел "Профиль".</p>
+        </div>
+
+        <div class="step">
+            <span class="step-num">3</span>
+            <span class="step-title">Найдите раздел "Аккаунт"</span>
+            <p>Прокрутите вниз до раздела "Аккаунт".</p>
+        </div>
+
+        <div class="step">
+            <span class="step-num">4</span>
+            <span class="step-title">Нажмите "Удалить аккаунт"</span>
+            <p>Нажмите на кнопку "Удалить аккаунт" красного цвета.</p>
+        </div>
+
+        <div class="step">
+            <span class="step-num">5</span>
+            <span class="step-title">Подтвердите удаление</span>
+            <p>Подтвердите действие в диалоговом окне. Удаление необратимо.</p>
+        </div>
+
+        <div class="warning">
+            <div class="warning-title">&#9888; Какие данные будут удалены:</div>
+            <ul>
+                <li>Личные данные (имя, email, возраст, пол, рост, вес)</li>
+                <li>Все данные о тренировках и история</li>
+                <li>Данные о здоровье (пульс, шаги, замеры тела)</li>
+                <li>Дневник питания и водный баланс</li>
+                <li>Достижения и очки</li>
+                <li>Привычки и цели</li>
+                <li>Фото прогресса</li>
+                <li>Запланированные тренировки</li>
+                <li>Данные о подписке Premium</li>
+            </ul>
+        </div>
+
+        <div class="warning">
+            <div class="warning-title">&#128337; Сроки удаления:</div>
+            <ul>
+                <li>Аккаунт удаляется <strong>немедленно</strong> после подтверждения</li>
+                <li>Все данные из Firebase удаляются в течение <strong>30 дней</strong></li>
+                <li>Данные из рекламных систем (Яндекс) удаляются согласно их политике</li>
+                <li>Восстановление аккаунта после удаления <strong>невозможно</strong></li>
+            </ul>
+        </div>
+
+        <h2>Альтернативный способ</h2>
+        <p>Если у вас нет доступа к приложению, вы можете запросить удаление аккаунта по электронной почте:</p>
+
+        <div class="contact">
+            <p>Напишите нам на</p>
+            <a href="mailto:fittrack.app@gmail.com">fittrack.app@gmail.com</a>
+            <p style="margin-top: 10px; color: #888; font-size: 14px;">Укажите email, привязанный к аккаунту. Удаление будет выполнено в течение 7 рабочих дней.</p>
+        </div>
+
+        <p style="margin-top: 40px; color: #666; font-size: 13px; text-align: center;">&copy; 2026 FitTrack. Все права защищены.</p>
+    </div>
+</body>
+</html>
